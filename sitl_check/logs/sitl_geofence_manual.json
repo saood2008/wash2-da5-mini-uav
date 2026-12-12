@@ -1,0 +1,19 @@
+{
+ "scenario": "geofence_manual",
+ "max_dist_home_m": 31.2,
+ "max_alt_m": 30.5,
+ "rtl_seen": true,
+ "landed": true,
+ "rtl_at_dist_m": 30.8,
+ "rtl_after_s": 31.3,
+ "final_dist_home_m": 0.5,
+ "duration_s": 85.5,
+ "failsafe_texts": [
+  "Preflight Fail: No connection to the GCS",
+  "Geofence: exceeding maximum distance to Home",
+  "Failsafe activated: entering Hold for 5 seconds\t",
+  "Failsafe activated\t",
+  "RTL: start return at 520 m (30 m above destination",
+  "RTL: land at destination\t"
+ ]
+}

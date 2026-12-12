@@ -1,0 +1,84 @@
+[    0.9s] heartbeat from system 1 component 0
+[    0.9s] param BAT1_CAPACITY = 3000.0
+[    0.9s] param BAT_LOW_THR = 0.25
+[    0.9s] param BAT_CRIT_THR = 0.15
+[    0.9s] param BAT_EMERGEN_THR = 0.08
+[    0.9s] param COM_LOW_BAT_ACT = 3
+[    0.9s] param COM_FLT_TIME_MAX = 600
+[    0.9s] param NAV_RCL_ACT = 2
+[    0.9s] param COM_FAIL_ACT_T = 5.0
+[    0.9s] param COM_DL_LOSS_T = 10
+[    0.9s] param NAV_DLL_ACT = 2
+[    0.9s] param GF_ACTION = 3
+[    0.9s] param GF_MAX_HOR_DIST = 100.0
+[    0.9s] param GF_MAX_VER_DIST = 50.0
+[    0.9s] param RTL_RETURN_ALT = 30.0
+[    0.9s] param RTL_DESCEND_ALT = 10.0
+[    0.9s] plan: 6 items, planned home [47.397742, 8.545594, 488]
+[    0.9s] mission upload ack = 0 (0 = MAV_MISSION_ACCEPTED)
+[    1.9s] MODE ? -> AUTO.LOITER(HOLD)  armed=False  dist_home=0.0 m  alt=0.0 m
+[   15.9s] start position lat=47.3977432 lon=8.5455936
+[   15.9s] set mode ack=0, arm ack=0
+[   15.9s] STATUSTEXT: Armed by external command	
+[   16.0s] STATUSTEXT: Executing Mission	
+[   16.0s] STATUSTEXT: Climb to 10.0 meters above home	
+[   16.0s] MODE AUTO.LOITER(HOLD) -> AUTO.MISSION  armed=True  dist_home=0.1 m  alt=0.0 m
+[   17.8s] STATUSTEXT: Takeoff detected	
+[   27.7s] reached mission item 0 dist_home=0.2 m
+[   29.4s] reached mission item 0 dist_home=1.6 m
+[   30.4s] reached mission item 0 dist_home=4.9 m
+[   31.4s] reached mission item 0 dist_home=8.7 m
+[   32.4s] reached mission item 0 dist_home=12.4 m
+[   33.5s] reached mission item 0 dist_home=16.3 m
+[   34.5s] reached mission item 0 dist_home=20.3 m
+[   35.5s] reached mission item 0 dist_home=23.7 m
+[   36.5s] reached mission item 0 dist_home=26.5 m
+[   37.2s] reached mission item 1 dist_home=27.9 m
+[   37.5s] reached mission item 1 dist_home=28.5 m
+[   38.6s] reached mission item 1 dist_home=29.8 m
+[   39.6s] reached mission item 1 dist_home=30.2 m
+[   40.6s] reached mission item 1 dist_home=30.7 m
+[   41.6s] reached mission item 1 dist_home=31.4 m
+[   42.6s] reached mission item 1 dist_home=32.5 m
+[   43.6s] reached mission item 1 dist_home=34.3 m
+[   44.6s] reached mission item 1 dist_home=36.5 m
+[   45.7s] reached mission item 1 dist_home=38.7 m
+[   46.7s] reached mission item 1 dist_home=40.3 m
+[   47.4s] reached mission item 2 dist_home=41.2 m
+[   47.7s] reached mission item 2 dist_home=41.5 m
+[   48.7s] reached mission item 2 dist_home=42.2 m
+[   49.7s] reached mission item 2 dist_home=41.3 m
+[   50.7s] reached mission item 2 dist_home=39.4 m
+[   51.8s] reached mission item 2 dist_home=37.4 m
+[   52.8s] reached mission item 2 dist_home=35.5 m
+[   53.8s] reached mission item 2 dist_home=33.9 m
+[   54.8s] reached mission item 2 dist_home=32.5 m
+[   55.8s] reached mission item 2 dist_home=31.5 m
+[   56.8s] reached mission item 2 dist_home=31.0 m
+[   57.7s] reached mission item 3 dist_home=30.7 m
+[   58.8s] reached mission item 3 dist_home=30.0 m
+[   59.9s] reached mission item 3 dist_home=28.6 m
+[   60.9s] reached mission item 3 dist_home=26.1 m
+[   61.9s] reached mission item 3 dist_home=22.3 m
+[   62.9s] reached mission item 3 dist_home=18.5 m
+[   64.0s] reached mission item 3 dist_home=14.4 m
+[   65.0s] reached mission item 3 dist_home=10.1 m
+[   66.0s] reached mission item 3 dist_home=6.3 m
+[   67.0s] reached mission item 3 dist_home=3.3 m
+[   67.7s] STATUSTEXT: Mission finished, loitering	
+[   67.7s] reached mission item 5 dist_home=2.0 m
+[   67.7s] STATUSTEXT: Returning to launch	
+[   67.8s] STATUSTEXT: RTL: start return at 500 m (10 m above destination
+[   67.8s] STATUSTEXT: )	
+[   68.0s] reached mission item 5 dist_home=1.4 m
+[   68.6s] MODE AUTO.MISSION -> AUTO.RTL(RETURN)  armed=True  dist_home=0.6 m  alt=9.7 m
+[   69.0s] reached mission item 5 dist_home=0.2 m
+[   70.1s] reached mission item 5 dist_home=0.5 m
+[   71.0s] STATUSTEXT: RTL: land at destination	
+[   71.1s] reached mission item 5 dist_home=0.7 m
+[   72.1s] reached mission item 5 dist_home=0.6 m
+[   77.2s] reached mission item 5 dist_home=0.4 m
+[   88.2s] STATUSTEXT: Landing detected	
+[   90.2s] STATUSTEXT: Disarmed by landing	
+[   90.8s] MODE AUTO.RTL(RETURN) -> AUTO.LOITER(HOLD)  armed=False  dist_home=0.3 m  alt=0.1 m
+[   91.1s] RESULT {"scenario": "mission", "max_dist_home_m": 42.1, "max_alt_m": 11.1, "rtl_seen": true, "landed": true, "rtl_at_dist_m": 0.1, "rtl_after_s": 51.2, "final_dist_home_m": 0.3, "duration_s": 73.2, "failsafe_texts": ["Returning to launch\t", "RTL: start return at 500 m (10 m above destination", "RTL: land at destination\t"]}

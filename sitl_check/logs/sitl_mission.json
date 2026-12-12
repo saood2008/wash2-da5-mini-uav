@@ -1,0 +1,16 @@
+{
+ "scenario": "mission",
+ "max_dist_home_m": 42.1,
+ "max_alt_m": 11.1,
+ "rtl_seen": true,
+ "landed": true,
+ "rtl_at_dist_m": 0.1,
+ "rtl_after_s": 51.2,
+ "final_dist_home_m": 0.3,
+ "duration_s": 73.2,
+ "failsafe_texts": [
+  "Returning to launch\t",
+  "RTL: start return at 500 m (10 m above destination",
+  "RTL: land at destination\t"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "scenario": "geofence_shrink",
+ "max_dist_home_m": 30.9,
+ "max_alt_m": 31.7,
+ "rtl_seen": true,
+ "landed": true,
+ "rtl_at_dist_m": 30.5,
+ "rtl_after_s": 27.3,
+ "final_dist_home_m": 0.3,
+ "duration_s": 81.8,
+ "failsafe_texts": [
+  "Geofence: exceeding maximum distance to Home",
+  "Failsafe activated: entering Hold for 5 seconds\t",
+  "Failsafe activated\t",
+  "RTL: start return at 521 m (30 m above destination",
+  "RTL: land at destination\t"
+ ]
+}

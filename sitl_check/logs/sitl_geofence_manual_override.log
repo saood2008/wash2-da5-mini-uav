@@ -1,0 +1,39 @@
+[    0.8s] heartbeat from system 1 component 0
+[    0.8s] param BAT1_CAPACITY = 3000.0
+[    0.8s] param BAT_LOW_THR = 0.25
+[    0.8s] param BAT_CRIT_THR = 0.15
+[    0.8s] param BAT_EMERGEN_THR = 0.08
+[    0.8s] param COM_LOW_BAT_ACT = 3
+[    0.8s] param COM_FLT_TIME_MAX = 600
+[    0.8s] param NAV_RCL_ACT = 2
+[    0.8s] param COM_FAIL_ACT_T = 5.0
+[    0.8s] param COM_DL_LOSS_T = 10
+[    0.8s] param NAV_DLL_ACT = 2
+[    0.8s] param GF_ACTION = 3
+[    0.8s] param GF_MAX_HOR_DIST = 25.0
+[    0.8s] param GF_MAX_VER_DIST = 50.0
+[    0.8s] param RTL_RETURN_ALT = 30.0
+[    0.8s] param RTL_DESCEND_ALT = 10.0
+[    0.8s] plan: 6 items, planned home [47.397742, 8.545594, 488]
+[    0.8s] mission upload ack = 0 (0 = MAV_MISSION_ACCEPTED)
+[    0.8s] STATUSTEXT: Preflight Fail: No connection to the GCS
+[    1.8s] MODE ? -> AUTO.LOITER(HOLD)  armed=False  dist_home=0.0 m  alt=-0.0 m
+[   15.8s] start position lat=47.3977434 lon=8.5455945
+[   15.8s] set mode ack=0, arm ack=0
+[   15.8s] STATUSTEXT: Armed by external command	
+[   15.9s] STATUSTEXT: Using default takeoff altitude: 2.5 m	
+[   15.9s] MODE AUTO.LOITER(HOLD) -> AUTO.TAKEOFF  armed=True  dist_home=0.0 m  alt=0.0 m
+[   17.7s] STATUSTEXT: Takeoff detected	
+[   23.0s] MODE AUTO.TAKEOFF -> AUTO.LOITER(HOLD)  armed=True  dist_home=0.2 m  alt=0.7 m
+[   32.9s] >>> Position mode ack=0; pushing the stick forward (north) towards the 25 m fence
+[   32.9s] STATUSTEXT: Pilot took over using sticks	
+[   33.1s] MODE AUTO.LOITER(HOLD) -> POSCTL  armed=True  dist_home=0.3 m  alt=1.3 m
+[   42.5s] STATUSTEXT: Geofence: exceeding maximum distance to Home
+[   42.5s] STATUSTEXT: Failsafe activated: entering Hold for 5 seconds	
+[   43.2s] MODE POSCTL -> AUTO.LOITER(HOLD)  armed=True  dist_home=28.2 m  alt=1.2 m
+[   47.5s] STATUSTEXT: Failsafe activated	
+[   47.6s] STATUSTEXT: RTL: start return at 521 m (30 m above destination
+[   47.6s] STATUSTEXT: )	
+[   48.3s] MODE AUTO.LOITER(HOLD) -> AUTO.RTL(RETURN)  armed=True  dist_home=31.2 m  alt=0.2 m
+[   49.3s] MODE AUTO.RTL(RETURN) -> POSCTL  armed=True  dist_home=31.0 m  alt=2.8 m
+[  438.2s] RESULT {"scenario": "geofence_manual", "max_dist_home_m": 31.6, "max_alt_m": 5.5, "rtl_seen": true, "landed": false, "rtl_at_dist_m": 31.0, "rtl_after_s": 31.1, "final_dist_home_m": 31.1, "duration_s": 420.4, "failsafe_texts": ["Preflight Fail: No connection to the GCS", "Geofence: exceeding maximum distance to Home", "Failsafe activated: entering Hold for 5 seconds\t", "Failsafe activated\t", "RTL: start return at 521 m (30 m above destination"]}

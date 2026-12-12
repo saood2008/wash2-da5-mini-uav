@@ -1,0 +1,52 @@
+[    0.6s] heartbeat from system 1 component 0
+[    0.6s] param BAT1_CAPACITY = 3000.0
+[    0.6s] param BAT_LOW_THR = 0.25
+[    0.6s] param BAT_CRIT_THR = 0.15
+[    0.6s] param BAT_EMERGEN_THR = 0.08
+[    0.6s] param COM_LOW_BAT_ACT = 3
+[    0.6s] param COM_FLT_TIME_MAX = 600
+[    0.6s] param NAV_RCL_ACT = 2
+[    0.6s] param COM_FAIL_ACT_T = 5.0
+[    0.6s] param COM_DL_LOSS_T = 10
+[    0.6s] param NAV_DLL_ACT = 2
+[    0.6s] param GF_ACTION = 3
+[    0.6s] param GF_MAX_HOR_DIST = 100.0
+[    0.6s] param GF_MAX_VER_DIST = 50.0
+[    0.6s] param RTL_RETURN_ALT = 30.0
+[    0.6s] param RTL_DESCEND_ALT = 10.0
+[    0.6s] plan: 6 items, planned home [47.397742, 8.545594, 488]
+[    0.6s] mission upload ack = 0 (0 = MAV_MISSION_ACCEPTED)
+[    1.6s] MODE ? -> AUTO.LOITER(HOLD)  armed=False  dist_home=0.1 m  alt=-0.1 m
+[   15.6s] start position lat=47.3977432 lon=8.545594
+[   15.7s] set mode ack=0, arm ack=0
+[   15.7s] STATUSTEXT: Armed by external command	
+[   15.7s] STATUSTEXT: Executing Mission	
+[   15.8s] STATUSTEXT: Climb to 10.0 meters above home	
+[   15.8s] MODE AUTO.LOITER(HOLD) -> AUTO.MISSION  armed=True  dist_home=0.1 m  alt=0.0 m
+[   17.6s] STATUSTEXT: Takeoff detected	
+[   27.7s] reached mission item 0 dist_home=0.1 m
+[   28.9s] reached mission item 0 dist_home=0.6 m
+[   29.9s] reached mission item 0 dist_home=3.2 m
+[   31.0s] reached mission item 0 dist_home=6.8 m
+[   32.0s] reached mission item 0 dist_home=10.5 m
+[   33.0s] reached mission item 0 dist_home=14.4 m
+[   33.7s] >>> cutting the GCS link now (no more GCS heartbeats), dist_home=17.2 m
+[   34.1s] reached mission item 0 dist_home=18.7 m
+[   35.1s] reached mission item 0 dist_home=22.6 m
+[   36.2s] reached mission item 0 dist_home=25.5 m
+[   37.2s] reached mission item 0 dist_home=27.8 m
+[   37.2s] reached mission item 1 dist_home=27.9 m
+[   38.2s] reached mission item 1 dist_home=29.3 m
+[   39.2s] reached mission item 1 dist_home=29.8 m
+[   40.2s] reached mission item 1 dist_home=30.0 m
+[   41.3s] reached mission item 1 dist_home=30.9 m
+[   42.3s] reached mission item 1 dist_home=32.5 m
+[   43.3s] reached mission item 1 dist_home=34.3 m
+[   44.3s] reached mission item 1 dist_home=36.6 m
+[   45.3s] reached mission item 1 dist_home=38.8 m
+[   46.2s] MODE AUTO.MISSION -> AUTO.LOITER(HOLD)  armed=True  dist_home=40.2 m  alt=10.2 m
+[   46.4s] reached mission item 1 dist_home=40.4 m
+[   47.4s] reached mission item 1 dist_home=41.4 m
+[   51.3s] MODE AUTO.LOITER(HOLD) -> AUTO.RTL(RETURN)  armed=True  dist_home=42.4 m  alt=10.4 m
+[  106.7s] MODE AUTO.RTL(RETURN) -> AUTO.MISSION  armed=False  dist_home=0.8 m  alt=0.1 m
+[  107.0s] RESULT {"scenario": "datalink", "max_dist_home_m": 42.5, "max_alt_m": 31.0, "rtl_seen": true, "landed": true, "rtl_at_dist_m": 42.4, "link_cut_at_s": 16.1, "rtl_after_s": 34.1, "final_dist_home_m": 0.8, "duration_s": 89.3, "failsafe_texts": []}
