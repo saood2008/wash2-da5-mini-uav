@@ -1,0 +1,21 @@
+%YAML 1.2
+---
+calibration_date: "2026-12-19 21:19"
+note: "SYNTHETIC calibration (rendered images, known true camera) - replace with real webcam calibration"
+image_width: 640
+image_height: 480
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 599.32166303836004, 0., 321.5948958930843, 0.,
+       599.87705144779363, 240.40115990256564, 0., 0., 1. ]
+distortion_coefficients: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ -0.12097497507752976, -0.082016890957220562,
+       0.0015030938957614069, -0.00040436532707084974,
+       0.94256273229194854 ]
+rms_reprojection_error_px: 0.18185952035904132
+images_used: 20

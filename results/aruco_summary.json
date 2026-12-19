@@ -1,0 +1,50 @@
+{
+ "calibration": {
+  "rms_px": 0.182,
+  "images_used": 20,
+  "fx": 599.3,
+  "fy": 599.9,
+  "cx": 321.6,
+  "cy": 240.4,
+  "k1": -0.121,
+  "true": {
+   "fx": 600,
+   "fy": 600,
+   "cx": 322,
+   "cy": 238,
+   "k1": -0.12
+  }
+ },
+ "distances": [
+  {
+   "true_m": 1.0,
+   "frames": 30,
+   "detected": 30,
+   "mean_abs_err_cm": 0.29,
+   "max_abs_err_cm": 0.88,
+   "mean_err_cm": 0.25,
+   "rel_err_pct": 0.29
+  },
+  {
+   "true_m": 2.0,
+   "frames": 30,
+   "detected": 30,
+   "mean_abs_err_cm": 1.89,
+   "max_abs_err_cm": 4.27,
+   "mean_err_cm": 1.88,
+   "rel_err_pct": 0.95
+  },
+  {
+   "true_m": 3.0,
+   "frames": 30,
+   "detected": 30,
+   "mean_abs_err_cm": 4.67,
+   "max_abs_err_cm": 15.13,
+   "mean_err_cm": 4.23,
+   "rel_err_pct": 1.56
+  }
+ ],
+ "fps_640x480": 492.0,
+ "cpu": "cloud container, 2 cores (UNVERIFIED on the laptop / Raspberry Pi)",
+ "synthetic": true
+}
